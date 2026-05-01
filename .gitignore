@@ -1,0 +1,39 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Session LinkedIn (contient des cookies sensibles)
+state.json
+
+# Fichiers de debug générés par le scraper
+debug_profile.html
+debug_api_responses.json
+logs/
+
+# Données persistantes Docker
+redis-data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Tests / couverture
+.pytest_cache/
+.coverage
+htmlcov/
